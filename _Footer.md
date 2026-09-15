@@ -1,6 +1,6 @@
 Gaming PC Optimalizálási Útmutató
 
-Üdv! Ez egy mérés-alapú útmutató gaming rendszerek finomhangolásához — nem egy "másold be ezt a 47 tweaket" lista, hanem egy módszertan: hogyan mérd le, hogy egy adott beállítás tényleg segít-e a TE géceden, mielőtt bevezetnéd.
+Üdv! Ez egy mérés-alapú útmutató gaming rendszerek finomhangolásához — nem egy "másold be ezt a 47 tweaket" lista, hanem egy módszertan: hogyan mérd le, hogy egy adott beállítás tényleg segít-e a te gépeden, mielőtt bevezetnéd.
 
 Miért más ez, mint a legtöbb "optimalizálási guide"?
 
@@ -13,7 +13,7 @@ Mit jelent az eredmény — hogyan értelmezd, mikor van rá szükséged egyált
 Hogyan tesztelj biztonságosan — lépésről lépésre, hogy tudd, mikor kell megállni
 Esettanulmány: egy 8 éves laptop, 14 FPS-től 60+ FPS-ig
 
-Ez az útmutató egy valós projektből született: egy Lenovo Y520 laptop (i5-7300HQ, GTX 1050 Ti, 16GB RAM) optimalizálásából, ami hivatalosan nem is felel meg a Rust minimum gépigényének. Minden fejezet ebből a folyamatból jött, valós méréssel alátámasztva.
+Ez az útmutató egy valós projektből született: egy Lenovo Y520 laptop (i5-7300HQ, GTX 1050, 16GB RAM) optimalizálásából, ami hivatalosan nem is felel meg a Rust minimum gépigényének. Minden fejezet ebből a folyamatból jött, valós méréssel alátámasztva.
 
 Tartalomjegyzék
 [[01 - Mérési alapok, eszközök]]
